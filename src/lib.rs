@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-amazon-prime-dl: Amazon Prime video downloader model.
 //!
 //! Real implementation: videos, downloads, validation.

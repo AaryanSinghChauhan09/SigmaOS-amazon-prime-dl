@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-amazon-prime-dl — CLI over the AmazonPrimeDl entity store.
 //!
 //! Commands per entity (video (Video), download (Download)):
