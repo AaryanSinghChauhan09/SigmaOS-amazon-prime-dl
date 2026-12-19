@@ -1,6 +1,6 @@
 ---
 name: sigmaos-amazon-prime-dl-maintenance
-description: Maintain SigmaOS-amazon-prime-dl (system): Amazon Prime video downloader model.
+description: "Maintain SigmaOS-amazon-prime-dl (system): Amazon Prime video downloader model."
 ---
 
 # SigmaOS-amazon-prime-dl Maintenance & Parity Skill
