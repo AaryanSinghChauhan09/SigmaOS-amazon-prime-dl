@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Amazon Prime video downloader model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-amazon-prime-dl` · Version `0.1.0` · Kind `media_tool` · Category `Multimedia`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

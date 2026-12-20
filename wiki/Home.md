@@ -1,6 +1,6 @@
 # SigmaOS-amazon-prime-dl
 
-GitHub description is a placeholder; component scope remains unclassified.
+Amazon Prime video downloader model.
 
 ## Overview
 
