@@ -7,7 +7,7 @@ description = "Amazon Prime video downloader model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-amazon-prime-dl"]
 depends_on = []
 
 [maturity]
