@@ -4,7 +4,7 @@ Amazon Prime video downloader model.
 
 ## Overview
 
-`SigmaOS-amazon-prime-dl` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-amazon-prime-dl` — Amazon Prime video downloader model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
