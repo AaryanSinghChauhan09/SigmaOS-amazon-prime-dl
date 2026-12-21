@@ -4,7 +4,7 @@ Amazon Prime video downloader model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-amazon-prime-dl`
 - **Maturity:** Implemented
 - **Language:** rust
 
