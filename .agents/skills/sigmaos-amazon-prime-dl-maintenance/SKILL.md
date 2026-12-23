@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-amazon-prime-dl` code, tests, manifes
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-amazon-prime-dl" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
